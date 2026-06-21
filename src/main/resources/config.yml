@@ -1,0 +1,216 @@
+# ============================================
+#          SMPUtils Configuration
+#         Author: D4NGER | v1.0.0
+# ============================================
+# MiniMessage format is used for ALL messages.
+# Small font: wrap text in <font:uniform>...</font:uniform>
+# Gradient:   <gradient:#HEX1:#HEX2>text</gradient>
+# Bold:       <b>text</b>
+# Color:      <color:#HEX>text</color>
+# ============================================
+
+# Global plugin prefix (MiniMessage format)
+prefix: "<b><color:#FF0000>sᴍᴘ</color></b> <dark_gray>»</dark_gray> "
+
+# ============================================
+#              Back System
+# ============================================
+back:
+  enabled: false
+  expire-seconds: 128
+  countdown-seconds: 5
+  cancel-on-move: true
+  move-threshold: 0.5
+  sounds:
+    respawn-notify: "BLOCK_AMETHYST_BLOCK_CHIME"
+    countdown-tick: "BLOCK_NOTE_BLOCK_BASEDRUM"
+    teleport: "ENTITY_ENDERMAN_TELEPORT"
+  messages:
+    death-notify: "<gradient:#FF4444:#FF0000><font:uniform>you died! use</font:uniform></gradient> <b><white>/back</white></b> <gradient:#FF4444:#FF0000><font:uniform>to return to your death location.</font:uniform></gradient>"
+    expire-info: "<gradient:#FF8800:#FF4400><font:uniform>expires in</font:uniform></gradient> <white>{seconds}s</white>"
+    teleporting-title: "<b><gradient:#FF4444:#FF0000>returning...</gradient></b>"
+    teleporting-subtitle: "<gradient:#FF6600:#FF2200>in {seconds} seconds</gradient>"
+    teleported: "<gradient:#FF4444:#FF0000><font:uniform>teleported to death location!</font:uniform></gradient>"
+    cancelled-move: "<color:#FF4444><font:uniform>teleport cancelled! you moved.</font:uniform></color>"
+    no-death: "<color:#FF4444><font:uniform>no death location found!</font:uniform></color>"
+    disabled: "<color:#FF4444><font:uniform>back system is disabled!</font:uniform></color>"
+    already-teleporting: "<color:#FF4444><font:uniform>you are already teleporting!</font:uniform></color>"
+
+# ============================================
+#             Spawn System
+# ============================================
+spawn:
+  countdown-seconds: 5
+  cancel-on-move: true
+  move-threshold: 0.5
+  sounds:
+    countdown-tick: "BLOCK_NOTE_BLOCK_HAT"
+    teleport: "ENTITY_ENDERMAN_TELEPORT"
+  messages:
+    prefix: "<b><gradient:#58FF00:#29FF06>ѕᴘᴀᴡɴ</gradient></b>"
+    teleporting-title: "<b><gradient:#58FF00:#29FF06>ᴛᴇʟᴇᴘᴏʀᴛɪɴɢ...</gradient></b>"
+    teleporting-subtitle: "<gradient:#58FF00:#29FF06>ɪɴ {seconds} ꜱᴇᴄᴏɴᴅꜱ</gradient>"
+    teleported: "<gradient:#58FF00:#29FF06><font:uniform>teleported to spawn!</font:uniform></gradient>"
+    cancelled-move: "<color:#FF4444><font:uniform>teleport cancelled! you moved.</font:uniform></color>"
+    spawn-set: "<gradient:#58FF00:#29FF06><font:uniform>spawn location set!</font:uniform></gradient>"
+    no-spawn: "<color:#FF4444><font:uniform>no spawn location set!</font:uniform></color>"
+    already-teleporting: "<color:#FF4444><font:uniform>you are already teleporting!</font:uniform></color>"
+
+# ============================================
+#             Recipe System
+# ============================================
+recipes:
+  sounds:
+    gui-open: "BLOCK_CHEST_OPEN"
+    item-click: "UI_BUTTON_CLICK"
+    back-button: "UI_BUTTON_CLICK"
+    close-button: "BLOCK_CHEST_CLOSE"
+
+# ============================================
+#             GUI Settings
+# ============================================
+gui:
+  recipe-list-title: "<b><gradient:#FFD700:#FFA500>ᴄᴜꜱᴛᴏᴍ ʀᴇᴄɪᴘᴇꜱ</gradient></b>"
+  recipe-view-title: "<b><gradient:#FFD700:#FFA500>ʀᴇᴄɪᴘᴇ ᴠɪᴇᴡ</gradient></b>"
+
+# ============================================
+#       Join Recipe Reminder System
+# ============================================
+join-reminder:
+  enabled: true
+  stop-after-minutes: 30
+  phase1:
+    end-minutes: 10
+    interval-minutes: 2
+  phase2:
+    interval-minutes: 5
+  sounds:
+    reminder: "ENTITY_EXPERIENCE_ORB_PICKUP"
+    reminder-volume: 0.8
+    reminder-pitch: 1.2
+    first-join: "ENTITY_PLAYER_LEVELUP"
+    first-join-volume: 0.8
+    first-join-pitch: 1.0
+    welcome-back: "BLOCK_NOTE_BLOCK_CHIME"
+    welcome-back-volume: 0.7
+    welcome-back-pitch: 1.3
+  messages:
+    first-join-welcome:
+      - ""
+      - "    <b><gradient:#FFD700:#FF8C00>★</gradient></b> <b><gradient:#58FF00:#29FF06>ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ᴛʜᴇ ꜱᴍᴘ!</gradient></b> <b><gradient:#FFD700:#FF8C00>★</gradient></b>"
+      - ""
+      - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>this server has</font:uniform></gradient> <b><gradient:#FFD700:#FFA500>ᴄᴜꜱᴛᴏᴍ ᴄʀᴀꜰᴛɪɴɢ ʀᴇᴄɪᴘᴇꜱ</gradient></b><gradient:#AAAAAA:#CCCCCC>!</gradient>"
+      - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>craft items like</font:uniform></gradient> <gradient:#00BFFF:#1E90FF>ᴛʀɪᴅᴇɴᴛ</gradient><gray>,</gray> <gradient:#DA70D6:#9B59B6>ꜱʜᴜʟᴋᴇʀ ʙᴏx</gradient><gray>,</gray> <gradient:#CCCCCC:#FFFFFF>ᴄᴏʙᴡᴇʙ</gradient> <gradient:#AAAAAA:#CCCCCC><font:uniform>& more!</font:uniform></gradient>"
+      - ""
+      - "  <b><gradient:#FFD700:#FFA500>→</gradient></b> <gradient:#FFD700:#FFA500><font:uniform>type</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>to see all custom recipes!</font:uniform></gradient>"
+      - ""
+    welcome-back:
+      - ""
+      - "  <b><gradient:#58FF00:#29FF06>ᴡᴇʟᴄᴏᴍᴇ ʙᴀᴄᴋ!</gradient></b>"
+      - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>don't forget to check out our</font:uniform></gradient> <b><gradient:#FFD700:#FFA500>ᴄᴜꜱᴛᴏᴍ ʀᴇᴄɪᴘᴇꜱ</gradient></b><gray>!</gray>"
+      - "  <b><gradient:#FFD700:#FFA500>→</gradient></b> <gradient:#FFD700:#FFA500><font:uniform>type</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>to view them!</font:uniform></gradient>"
+      - ""
+    reminders:
+      - type: "general"
+        lines:
+          - ""
+          - "  <b><gradient:#FFD700:#FF8C00>✦</gradient></b> <b><gradient:#FFD700:#FFA500>ᴄᴜꜱᴛᴏᴍ ʀᴇᴄɪᴘᴇꜱ</gradient></b> <b><gradient:#FFD700:#FF8C00>✦</gradient></b>"
+          - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>did you know? you can craft a</font:uniform></gradient> <b><gradient:#00BFFF:#1E90FF>ᴛʀɪᴅᴇɴᴛ</gradient></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>with iron & diamonds!</font:uniform></gradient>"
+          - "  <gradient:#FFD700:#FFA500><font:uniform>type</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>to see how!</font:uniform></gradient>"
+          - ""
+      - type: "shulker"
+        lines:
+          - ""
+          - "  <b><gradient:#DA70D6:#9B59B6>☆</gradient></b> <b><gradient:#DA70D6:#9B59B6>ꜱʜᴜʟᴋᴇʀ ʙᴏx ʀᴇᴄɪᴘᴇ</gradient></b> <b><gradient:#DA70D6:#9B59B6>☆</gradient></b>"
+          - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>need storage? craft a</font:uniform></gradient> <b><gradient:#DA70D6:#9B59B6>ꜱʜᴜʟᴋᴇʀ ʙᴏx</gradient></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>with diamonds!</font:uniform></gradient>"
+          - "  <gradient:#FFD700:#FFA500><font:uniform>type</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>for the full recipe!</font:uniform></gradient>"
+          - ""
+      - type: "cobweb"
+        lines:
+          - ""
+          - "  <b><gradient:#CCCCCC:#FFFFFF>◈</gradient></b> <b><gradient:#CCCCCC:#FFFFFF>ᴄᴏʙᴡᴇʙ ᴄʀᴀꜰᴛɪɴɢ</gradient></b> <b><gradient:#CCCCCC:#FFFFFF>◈</gradient></b>"
+          - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>you can now craft</font:uniform></gradient> <b><gradient:#CCCCCC:#FFFFFF>ᴄᴏʙᴡᴇʙꜱ</gradient></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>using string!</font:uniform></gradient>"
+          - "  <gradient:#FFD700:#FFA500><font:uniform>check</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>for details!</font:uniform></gradient>"
+          - ""
+      - type: "golden-apple"
+        lines:
+          - ""
+          - "  <b><gradient:#FFD700:#FFA500>❤</gradient></b> <b><gradient:#FFD700:#FFA500>ɢᴏʟᴅᴇɴ ᴀᴘᴘʟᴇ</gradient></b> <b><gradient:#FFD700:#FFA500>❤</gradient></b>"
+          - "  <gradient:#AAAAAA:#CCCCCC><font:uniform>craft</font:uniform></gradient> <b><gradient:#FFD700:#FFA500>ɢᴏʟᴅᴇɴ ᴀᴘᴘʟᴇꜱ</gradient></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>with gold ingots & apples!</font:uniform></gradient>"
+          - "  <gradient:#FFD700:#FFA500><font:uniform>see</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>for all custom crafts!</font:uniform></gradient>"
+          - ""
+      - type: "all-recipes"
+        lines:
+          - ""
+          - "  <b><gradient:#FF6B35:#FFD700>⚡</gradient></b> <b><gradient:#FF6B35:#FFD700>ᴄᴜꜱᴛᴏᴍ ʀᴇᴄɪᴘᴇꜱ ᴀᴠᴀɪʟᴀʙʟᴇ</gradient></b> <b><gradient:#FF6B35:#FFD700>⚡</gradient></b>"
+          - "  <gradient:#00BFFF:#1E90FF>ᴛʀɪᴅᴇɴᴛ</gradient> <dark_gray>•</dark_gray> <gradient:#DA70D6:#9B59B6>ꜱʜᴜʟᴋᴇʀ ʙᴏx</gradient> <dark_gray>•</dark_gray> <gradient:#CCCCCC:#FFFFFF>ᴄᴏʙᴡᴇʙ</gradient>"
+          - "  <gradient:#FFD700:#FFA500>ɢᴏʟᴅᴇɴ ᴀᴘᴘʟᴇ</gradient> <dark_gray>•</dark_gray> <gradient:#FFD700:#DAA520>ɢᴏʟᴅᴇɴ ᴄᴀʀʀᴏᴛ</gradient>"
+          - "  <gradient:#FFD700:#FFA500><font:uniform>type</font:uniform></gradient> <b><color:#FFFF55>/ʀᴇᴄɪᴘᴇ</color></b> <gradient:#FFD700:#FFA500><font:uniform>to view all of them!</font:uniform></gradient>"
+          - ""
+
+# ============================================
+#           General Messages
+# ============================================
+messages:
+  no-permission: "<color:#FF4444><font:uniform>you don't have permission!</font:uniform></color>"
+  player-only: "<color:#FF4444><font:uniform>this command is for players only!</font:uniform></color>"
+  config-reloaded: "<gradient:#58FF00:#29FF06><font:uniform>config reloaded!</font:uniform></gradient>"
+
+# ============================================
+#            Event System
+# ============================================
+event:
+  countdown-seconds: 10
+  fight-cooldown-seconds: 30
+  login-teleport-delay-seconds: 45
+  sounds:
+    wand-select: "BLOCK_NOTE_BLOCK_PLING"
+    arena-confirmed: "ENTITY_PLAYER_LEVELUP"
+    countdown-tick: "BLOCK_NOTE_BLOCK_BASEDRUM"
+    countdown-go: "ENTITY_ENDER_DRAGON_GROWL"
+    fight-winner: "UI_TOAST_CHALLENGE_COMPLETE"
+    event-start: "ENTITY_LIGHTNING_BOLT_THUNDER"
+    event-stop: "ENTITY_WITHER_DEATH"
+    kit-saved: "ENTITY_PLAYER_LEVELUP"
+    kit-deleted: "ENTITY_ITEM_BREAK"
+    pos-set: "BLOCK_NOTE_BLOCK_PLING"
+    arena-reset: "ENTITY_PLAYER_LEVELUP"
+    boundary-bounce: "ENTITY_ENDERMAN_TELEPORT"
+    wand-give: "ENTITY_ITEM_PICKUP"
+  messages:
+    prefix: "<b><gradient:#FF6B35:#FFD700>ᴇᴠᴇɴᴛ</gradient></b>"
+    event-started: "<gradient:#58FF00:#29FF06>ᴇᴠᴇɴᴛ ᴍᴏᴅᴇ</gradient> <b><gradient:#58FF00:#29FF06>ꜱᴛᴀʀᴛᴇᴅ!</gradient></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>all players are now spectators.</font:uniform></gradient>"
+    event-stopped: "<gradient:#FF4444:#FF0000>ᴇᴠᴇɴᴛ ᴍᴏᴅᴇ</gradient> <b><gradient:#FF4444:#FF0000>ꜱᴛᴏᴘᴘᴇᴅ!</gradient></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>all players returned.</font:uniform></gradient>"
+    wand-given: "<gradient:#FFD700:#FFA500>ᴀʀᴇɴᴀ ᴡᴀɴᴅ ɢɪᴠᴇɴ!</gradient> <gradient:#AAAAAA:#CCCCCC><font:uniform>left-click=pos1, right-click=pos2</font:uniform></gradient>"
+    pos1-set: "<gradient:#58FF00:#29FF06><font:uniform>first corner set!</font:uniform></gradient> <gradient:#AAAAAA:#CCCCCC>({x}, {y}, {z})</gradient>"
+    pos2-set: "<gradient:#58FF00:#29FF06><font:uniform>second corner set!</font:uniform></gradient> <gradient:#AAAAAA:#CCCCCC>({x}, {y}, {z})</gradient>"
+    arena-confirmed: "<b><gradient:#58FF00:#29FF06><font:uniform>arena selected & snapshot saved!</font:uniform></gradient></b>"
+    arena-not-set: "<gradient:#FF4444:#FF0000><font:uniform>arena is not set!</font:uniform></gradient> <gradient:#AAAAAA:#CCCCCC><font:uniform>use</font:uniform></gradient> <b><white>/smp event wand</white></b>"
+    arena-reset: "<gradient:#58FF00:#29FF06><font:uniform>arena reset to snapshot!</font:uniform></gradient>"
+    snapshot-saved: "<gradient:#58FF00:#29FF06><font:uniform>arena snapshot saved!</font:uniform></gradient>"
+    spawn-pos-set: "<gradient:#58FF00:#29FF06><font:uniform>spawn position {index} set!</font:uniform></gradient>"
+    spawn-pos-not-set: "<gradient:#FF4444:#FF0000><font:uniform>spawn positions not set!</font:uniform></gradient>"
+    kit-saved: "<gradient:#58FF00:#29FF06><font:uniform>kit</font:uniform></gradient> <b><white>'{name}'</white></b> <gradient:#58FF00:#29FF06><font:uniform>saved!</font:uniform></gradient>"
+    kit-deleted: "<gradient:#FF4444:#FF0000><font:uniform>kit</font:uniform></gradient> <b><white>'{name}'</white></b> <gradient:#FF4444:#FF0000><font:uniform>deleted!</font:uniform></gradient>"
+    kit-not-found: "<gradient:#FF4444:#FF0000><font:uniform>kit</font:uniform></gradient> <b><white>'{name}'</white></b> <gradient:#FF4444:#FF0000><font:uniform>not found!</font:uniform></gradient>"
+    fight-starting: "<gradient:#FFD700:#FFA500>⚔ <font:uniform>fight starting:</font:uniform></gradient> <b><white>{player1}</white></b> <gradient:#FFD700:#FFA500><font:uniform>vs</font:uniform></gradient> <b><white>{player2}</white></b> <gradient:#AAAAAA:#CCCCCC><font:uniform>[kit: {kit}]</font:uniform></gradient>"
+    fight-started: "<gradient:#FF4444:#FF0000>⚔ <font:uniform>fight started!</font:uniform></gradient> <b><white>{player1}</white></b> <gradient:#FF4444:#FF0000><font:uniform>vs</font:uniform></gradient> <b><white>{player2}</white></b>"
+    fight-active: "<gradient:#FF4444:#FF0000><font:uniform>a fight is already in progress!</font:uniform></gradient>"
+    fight-winner: "<b><gradient:#FFD700:#FFA500>⭐ <font:uniform>winner:</font:uniform></gradient></b> <b><white>{winner}</white></b>"
+    fight-cooldown: "<gradient:#FF4444:#FF0000><font:uniform>please wait before starting another fight!</font:uniform></gradient>"
+    player-not-online: "<gradient:#FF4444:#FF0000><font:uniform>player</font:uniform></gradient> <b><white>'{name}'</white></b> <gradient:#FF4444:#FF0000><font:uniform>is not online!</font:uniform></gradient>"
+    same-player: "<gradient:#FF4444:#FF0000><font:uniform>players must be different!</font:uniform></gradient>"
+    boundary-warning: "<gradient:#FF4444:#FF0000>⚠ <font:uniform>you cannot leave the arena area!</font:uniform></gradient>"
+    countdown-title: "<b><gradient:#FFD700:#FFA500>{seconds}</gradient></b>"
+    countdown-subtitle: "<gradient:#AAAAAA:#CCCCCC><font:uniform>get ready to fight!</font:uniform></gradient>"
+    fight-title: "<b><gradient:#FF4444:#FF0000>ꜰɪɢʜᴛ!</gradient></b>"
+    fight-subtitle: "<gradient:#AAAAAA:#CCCCCC><font:uniform>good luck!</font:uniform></gradient>"
+    winner-title: "<b><gradient:#FFD700:#FFA500>⭐ ᴡɪɴɴᴇʀ!</gradient></b>"
+    winner-subtitle: "<b><white>{winner}</white></b>"
+    players-returned: "<gradient:#58FF00:#29FF06><font:uniform>all players returned to their locations.</font:uniform></gradient>"
+    teleported-to-arena: "<gradient:#58FF00:#29FF06><font:uniform>teleported to event arena!</font:uniform></gradient>"
+    actionbar-pos1: "<gradient:#58FF00:#29FF06>✔ <font:uniform>position 1 set!</font:uniform></gradient>"
+    actionbar-pos2: "<gradient:#58FF00:#29FF06>✔ <font:uniform>position 2 set!</font:uniform></gradient>"
+    event-ended-offline: "<gradient:#58FF00:#29FF06><font:uniform>event ended while you were offline.</font:uniform></gradient> <gradient:#AAAAAA:#CCCCCC><font:uniform>you have been returned to your last location.</font:uniform></gradient>"
+    event-ended-waiting: "<gradient:#58FF00:#29FF06><font:uniform>event ended.</font:uniform></gradient> <gradient:#AAAAAA:#CCCCCC><font:uniform>you have been returned to your last location.</font:uniform></gradient>"
+    fighter-disconnected: "<gradient:#FF4444:#FF0000><font:uniform>a fighter disconnected! fight ended.</font:uniform></gradient>"

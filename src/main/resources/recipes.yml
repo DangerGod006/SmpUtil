@@ -1,0 +1,85 @@
+# ============================================
+#          SMPUtils - Recipes Config
+#         Author: D4NGER | v1.0.0
+# ============================================
+# All recipe data is stored here.
+# grid slots: 0-8 (left-to-right, top-to-bottom)
+# Use AIR for empty slots.
+
+recipes:
+  trident:
+    enabled: true
+    result-material: TRIDENT
+    result-amount: 1
+    grid:
+      0: AIR
+      1: IRON_INGOT
+      2: IRON_INGOT
+      3: AIR
+      4: DIAMOND
+      5: IRON_INGOT
+      6: AIR
+      7: DIAMOND
+      8: AIR
+
+  cobweb:
+    enabled: true
+    result-material: COBWEB
+    result-amount: 1
+    string-cost: 32
+    grid:
+      0: STRING
+      1: STRING
+      2: AIR
+      3: AIR
+      4: STRING
+      5: AIR
+      6: STRING
+      7: STRING
+      8: AIR
+
+  shulker_box:
+    enabled: true
+    result-material: SHULKER_BOX
+    result-amount: 1
+    grid:
+      0: DIAMOND
+      1: DIAMOND
+      2: DIAMOND
+      3: DIAMOND
+      4: CHEST
+      5: DIAMOND
+      6: DIAMOND
+      7: DIAMOND
+      8: DIAMOND
+
+  golden_apple:
+    enabled: true
+    result-material: GOLDEN_APPLE
+    result-amount: 1
+    grid:
+      0: AIR
+      1: GOLD_INGOT
+      2: AIR
+      3: GOLD_INGOT
+      4: APPLE
+      5: GOLD_INGOT
+      6: AIR
+      7: GOLD_INGOT
+      8: AIR
+
+  string_dupe:
+    enabled: true
+    result-material: STRING
+    result-amount: 32
+    output-amount: 32
+    grid:
+      0: AIR
+      1: AIR
+      2: AIR
+      3: AIR
+      4: STRING
+      5: AIR
+      6: AIR
+      7: AIR
+      8: AIR

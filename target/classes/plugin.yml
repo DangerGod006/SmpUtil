@@ -1,0 +1,46 @@
+name: SmpUtils
+version: '1.0.0'
+main: com.d4nger.smputils.SMPUtils
+api-version: '1.21'
+author: D4NGER
+description: Premium SMP Utility Plugin
+folia-supported: false
+
+commands:
+  recipe:
+    description: View custom recipes
+    usage: /<command>
+  setspawn:
+    description: Set the server spawn point
+    usage: /<command>
+    permission: smputils.admin.setspawn
+  spawn:
+    description: Teleport to spawn
+    usage: /<command>
+  smp:
+    description: SMP admin commands
+    usage: /<command> edit
+    permission: smputils.admin
+  back:
+    description: Teleport to your last death location
+    usage: /<command>
+
+permissions:
+  smputils.admin:
+    description: Full admin access
+    default: op
+  smputils.admin.setspawn:
+    description: Allows setting the server spawn
+    default: op
+  smputils.spawn:
+    description: Allows teleporting to spawn
+    default: true
+  smputils.recipe:
+    description: Allows viewing recipes
+    default: true
+  smputils.back:
+    description: Allows using /back
+    default: true
+  smputils.event:
+    description: Access to event commands
+    default: op
